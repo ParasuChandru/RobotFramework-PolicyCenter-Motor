@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.robot.html
+*.robot.log
+*.robot.xml
+reports/
+*.png
+.env
+venv/
+.venv/
+chromedriver
+chromedriver.exe
+config/

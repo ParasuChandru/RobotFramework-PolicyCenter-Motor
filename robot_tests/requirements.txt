@@ -1,0 +1,5 @@
+robotframework
+robotframework-seleniumlibrary
+robotframework-browser
+SeleniumBase>=4.0
+webdriver-manager
